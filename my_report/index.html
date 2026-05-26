@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>享乐有余，实现不足：大学生幸福指数调研报告</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Reading Progress Indicator -->
+    <div class="reading-progress"></div>
+
+    <!-- Floating PDF Button -->
+    <a href="survey_report.pdf" target="_blank" class="floating-pdf-btn">
+        <span class="pdf-icon">📄</span>
+        <span class="pdf-text">点击查看调研报告</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="nav-container">
+            <div class="nav-logo">幸福指数调研</div>
+            <ul class="nav-links">
+                <li><a href="#background">研究背景</a></li>
+                <li><a href="#methodology">研究方法</a></li>
+                <li><a href="#findings">核心发现</a></li>
+                <li><a href="#analysis">深度分析</a></li>
+                <li><a href="#theory">理论解释</a></li>
+                <li><a href="#strategy">教育策略</a></li>
+                <li><a href="#conclusion">结论</a></li>
+                <li><a href="#references">参考文献</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">📊 思政课小组调研成果</div>
+            <h1 class="hero-title">享乐有余，实现不足</h1>
+            <p class="hero-subtitle">大学生幸福指数的结构性困境与教育回应</p>
+            <p class="section-description">
+                基于26份有效问卷的系统分析，揭示当代大学生幸福感的深层结构性特征
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-number" data-animate-number="26" style="opacity: 1; transform: none;">26</div>
+                    <div class="stat-label">有效问卷</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-animate-number="84.6" data-suffix="%">84.6%</div>
+                    <div class="stat-label">大一学生占比</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-animate-number="76.9" data-suffix="%">76.9%</div>
+                    <div class="stat-label">存在负面情绪</div>
+                </div>
+            </div>
+
+            <!-- Hero Interactive Button -->
+            <button id="hero-animation-btn" class="hero-animation-btn">
+                <span class="btn-icon">🎬</span>
+                <span class="btn-text">点击观看3分钟报告解说</span>
+                <span class="btn-arrow">→</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Research Background -->
+    <section id="background" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">01</span>
+                <h2 class="section-title">研究背景与问题</h2>
+                <p class="section-description">理解当代大学生幸福感的时代背景与核心议题</p>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>📖 研究背景</h3>
+                <p>
+                    大学生活幸福指数，既是青年群体生活质量的直观反映，也关系到高等教育育人成效的评判标准。近年来，关于大学生心理焦虑、就业压力、意义感缺失的讨论层出不穷。
+                </p>
+                <p>
+                    然而，高校宿舍不断升级、食堂日益丰富、校园环境持续美化，学生的深层幸福感是否同步提升？《思想道德与法治》课程的核心使命，正是引导青年树立正确的人生观、价值观，在纷繁的现实压力中寻找属于自己的生命方向。
+                </p>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>❓ 核心问题</h3>
+                <p>
+                    为了更真切地理解身边同学的幸福状态，我们小组以"大学生活幸福指数"为主题开展了实证调研。数据初步显示：
+                </p>
+                <ul style="padding-left: 2rem; margin-top: 1rem;">
+                    <li style="margin-bottom: 0.5rem;">室友关系良好占 <strong>80.77%</strong></li>
+                    <li style="margin-bottom: 0.5rem;">睡眠质量尚可占 <strong>53.85%</strong></li>
+                    <li style="margin-bottom: 0.5rem;">自由支配时间充裕占 <strong>76.93%</strong></li>
+                    <li style="margin-bottom: 0.5rem;">专业满意度"拉完了"占比最高，为 <strong>26.92%</strong></li>
+                    <li style="margin-bottom: 0.5rem;">归属感"人上人"仅占 <strong>26.92%</strong></li>
+                    <li>近八成（<strong>76.92%</strong>）存在焦虑、低落、疲惫等负面情绪</li>
+                </ul>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>💡 核心发现</h3>
+                <p>
+                    为什么物质条件改善、基础服务提升，大学生的深层幸福感仍然不足？为什么大一学生已经出现显著的就业焦虑（40.91%"夯"）？这些问题无法仅用"心理问题"来解释，它们指向一个更深层的<strong>结构性困境</strong>。
+                </p>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>📚 核心概念</h3>
+                <p>
+                    <strong>享乐幸福感</strong>：以情绪体验为核心，追求快乐、避免痛苦，满足基本需求和舒适感。
+                </p>
+                <p>
+                    <strong>实现幸福感</strong>：以意义感、自我实现、潜能发挥为核心，即使伴随压力和挑战。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Methodology -->
+    <section id="methodology" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">02</span>
+                <h2 class="section-title">研究方法</h2>
+                <p class="section-description">样本分布与数据收集方式</p>
+            </div>
+
+            <div class="sample-stats animate-on-scroll">
+                <div class="sample-stat-item">
+                    <div class="sample-stat-number" data-animate-number="26">26</div>
+                    <div class="sample-stat-label">有效问卷总数</div>
+                </div>
+                <div class="sample-stat-item">
+                    <div class="sample-stat-number" data-animate-number="84.6" data-suffix="%">84.6%</div>
+                    <div class="sample-stat-label">大一学生占比</div>
+                </div>
+            </div>
+
+            <div class="chart-section animate-on-scroll">
+                <h3 class="chart-title">📊 年级分布</h3>
+                <div class="chart-container" style="height: 300px;">
+                    <canvas id="chart-grade"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section animate-on-scroll">
+                <h3 class="chart-title">👥 性别分布</h3>
+                <div class="chart-container" style="height: 300px;">
+                    <canvas id="chart-gender"></canvas>
+                </div>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>📝 数据说明</h3>
+                <p>
+                    本次调查采用问卷星线上问卷形式，调查对象以大一学生为主（84.62%），覆盖大一至大四各年级。采用5级李克特量表评估各项指标，包含"夯"（很好）、"顶级"（非常好）、"人上人"（较好）、"NPC"（一般）、"拉完了"（较差）五个等级。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Findings -->
+    <section id="findings" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">03</span>
+                <h2 class="section-title">核心发现</h2>
+                <p class="section-description">大学生幸福感的"双重失衡"特征</p>
+            </div>
+
+            <!-- Data Filter Controls -->
+            <div class="filter-controls animate-on-scroll">
+                <div class="filter-group">
+                    <span class="filter-label">按性别筛选</span>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-gender-filter="overall">全部</button>
+                        <button class="filter-btn" data-gender-filter="male">男性</button>
+                        <button class="filter-btn" data-gender-filter="female">女性</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">按年级筛选</span>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-grade-filter="freshman">大一</button>
+                        <button class="filter-btn" data-grade-filter="overall">全部</button>
+                    </div>
+                </div>
+                <p class="filter-note">💡 提示：点击按钮切换查看不同群体的数据分布，对比分析性别和年级差异</p>
+            </div>
+
+            <div class="comparison-grid animate-on-scroll">
+                <div class="comparison-column positive">
+                    <h3 class="comparison-title">
+                        <span style="font-size: 2rem;">😊</span>
+                        积极面：享乐幸福感
+                    </h3>
+                    <ul class="comparison-list">
+                        <li>
+                            <span>室友关系</span>
+                            <strong>80.77%</strong>
+                        </li>
+                        <li>
+                            <span>睡眠质量</span>
+                            <strong>53.85%</strong>
+                        </li>
+                        <li>
+                            <span>自由支配时间</span>
+                            <strong>76.93%</strong>
+                        </li>
+                    </ul>
+                </div>
+                <div class="comparison-column negative">
+                    <h3 class="comparison-title">
+                        <span style="font-size: 2rem;">😔</span>
+                        挑战面：实现幸福感
+                    </h3>
+                    <ul class="comparison-list">
+                        <li>
+                            <span>专业满意度</span>
+                            <strong>"拉完了" 26.92%</strong>
+                        </li>
+                        <li>
+                            <span>归属感</span>
+                            <strong>"人上人" 26.92%</strong>
+                        </li>
+                        <li>
+                            <span>负面情绪</span>
+                            <strong>76.92% 存在</strong>
+                        </li>
+                        <li>
+                            <span>就业焦虑</span>
+                            <strong>57.70% 存在</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Dimension Cards -->
+            <div class="dimension-cards-grid animate-on-scroll">
+                <!-- Positive Dimensions -->
+                <div class="dimension-card" data-dimension="roommateRelation">
+                    <div class="dimension-card-icon">🏠</div>
+                    <h3 class="dimension-card-title">室友相处关系</h3>
+                    <p class="dimension-card-summary">宿舍人际关系是最密切、最持久的社交场景</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>80.77%</strong> 积极评价</span>
+                    </div>
+                    <span class="dimension-card-tag positive">积极面</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="sleepQuality">
+                    <div class="dimension-card-icon">🛏️</div>
+                    <h3 class="dimension-card-title">睡眠质量</h3>
+                    <p class="dimension-card-summary">睡眠是身心恢复的基础，良好睡眠是幸福感的保障</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>69.23%</strong> 较好水平</span>
+                    </div>
+                    <span class="dimension-card-tag positive">积极面</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="freeTime">
+                    <div class="dimension-card-icon">⏰</div>
+                    <h3 class="dimension-card-title">自由支配时间</h3>
+                    <p class="dimension-card-summary">自由时间反映学生的生活自主性和自我发展条件</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>76.93%</strong> 时间充裕</span>
+                    </div>
+                    <span class="dimension-card-tag positive">积极面</span>
+                </div>
+
+                <!-- Challenge Dimensions -->
+                <div class="dimension-card" data-dimension="majorSatisfaction">
+                    <div class="dimension-card-icon">📚</div>
+                    <h3 class="dimension-card-title">专业满意度</h3>
+                    <p class="dimension-card-summary">专业满意度与学业投入和职业发展密切相关</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>26.92%</strong> 不满意</span>
+                    </div>
+                    <span class="dimension-card-tag challenge">挑战面</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="belonging">
+                    <div class="dimension-card-icon">🎯</div>
+                    <h3 class="dimension-card-title">学校归属感</h3>
+                    <p class="dimension-card-summary">归属感影响学习投入和心理健康</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>26.92%</strong> 强烈归属</span>
+                    </div>
+                    <span class="dimension-card-tag challenge">挑战面</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="anxietyFrequency">
+                    <div class="dimension-card-icon">😰</div>
+                    <h3 class="dimension-card-title">负面情绪频率</h3>
+                    <p class="dimension-card-summary">焦虑、低落、疲惫是常见的负面情绪</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>84.62%</strong> 存在负面情绪</span>
+                    </div>
+                    <span class="dimension-card-tag challenge">挑战面</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="employmentAnxiety">
+                    <div class="dimension-card-icon">💼</div>
+                    <h3 class="dimension-card-title">就业焦虑程度</h3>
+                    <p class="dimension-card-summary">就业焦虑反映学生对未来职业发展的担忧</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>57.70%</strong> 存在焦虑</span>
+                    </div>
+                    <span class="dimension-card-tag challenge">挑战面</span>
+                </div>
+
+                <!-- Neutral Dimensions -->
+                <div class="dimension-card" data-dimension="coursePressure">
+                    <div class="dimension-card-icon">📖</div>
+                    <h3 class="dimension-card-title">课程压力程度</h3>
+                    <p class="dimension-card-summary">课程压力是学业负担的直接体现</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>46.16%</strong> 中高压力</span>
+                    </div>
+                    <span class="dimension-card-tag neutral">中性</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="diningSatisfaction">
+                    <div class="dimension-card-icon">🍽️</div>
+                    <h3 class="dimension-card-title">餐饮满意度</h3>
+                    <p class="dimension-card-summary">餐饮满意度反映学生对校园餐饮服务的评价</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>69.23%</strong> 积极评价</span>
+                    </div>
+                    <span class="dimension-card-tag neutral">中性</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="infrastructure">
+                    <div class="dimension-card-icon">🏗️</div>
+                    <h3 class="dimension-card-title">基础设施满意度</h3>
+                    <p class="dimension-card-summary">包括宿舍、网络、快递、单车等设施</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>65.38%</strong> 积极评价</span>
+                    </div>
+                    <span class="dimension-card-tag neutral">中性</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="emotionalSupport">
+                    <div class="dimension-card-icon">🤝</div>
+                    <h3 class="dimension-card-title">情绪支持可及性</h3>
+                    <p class="dimension-card-summary">情绪支持反映学生获得帮助的难易程度</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>80.77%</strong> 可获得支持</span>
+                    </div>
+                    <span class="dimension-card-tag neutral">中性</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="livingExpense">
+                    <div class="dimension-card-icon">💰</div>
+                    <h3 class="dimension-card-title">生活费压力</h3>
+                    <p class="dimension-card-summary">经济压力是大学生常见的隐性负担</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>42.31%</strong> 中等压力</span>
+                    </div>
+                    <span class="dimension-card-tag neutral">中性</span>
+                </div>
+
+                <div class="dimension-card" data-dimension="consumptionValue">
+                    <div class="dimension-card-icon">🛒</div>
+                    <h3 class="dimension-card-title">日常消费性价比</h3>
+                    <p class="dimension-card-summary">消费性价比反映学生对物价的感知</p>
+                    <div class="dimension-card-stats">
+                        <span class="dimension-card-stat"><strong>61.54%</strong> 积极评价</span>
+                    </div>
+                    <span class="dimension-card-tag neutral">中性</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Analysis -->
+    <section id="analysis" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">04</span>
+                <h2 class="section-title">深度分析</h2>
+                <p class="section-description">关键交叉分析与结构性诊断</p>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>🔍 关键交叉分析</h3>
+                <p><strong>性别差异：</strong>女性专业满意度"拉完了"占36.36%，显著高于男性的20%，且女性无人选择"顶级"。这与女性对专业意义感的期待更高、更容易受社会比较影响密切相关。</p>
+                <p style="margin-top: 1rem;"><strong>焦虑关联：</strong>在"几乎每天"焦虑的群体中，71.43%选择就业焦虑"夯"，说明焦虑具有跨维度传导性——学业焦虑、就业焦虑、人际焦虑往往相互叠加。</p>
+                <p style="margin-top: 1rem;"><strong>生活费压力：</strong>大一学生中"NPC"（中等压力）占50%，经济压力集中于低年级。</p>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>🏗️ 结构性诊断：享乐有余、实现不足</h3>
+                <p>将积极面与挑战面并置，可以清晰地看到一种结构性特征：</p>
+                <table style="width: 100%; margin-top: 1.5rem; border-collapse: collapse;">
+                    <thead>
+                        <tr style="background: var(--color-coral-light);">
+                            <th style="padding: 1rem; text-align: left; border-radius: 8px 0 0 0;">维度</th>
+                            <th style="padding: 1rem; text-align: center;">积极面</th>
+                            <th style="padding: 1rem; text-align: center; border-radius: 0 8px 0 0;">薄弱面</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--color-warm-gray);">
+                            <td style="padding: 1rem;">人际关系</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--color-mint);">室友良好 80.77%</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--color-rose);">归属感仅 26.92%</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--color-warm-gray);">
+                            <td style="padding: 1rem;">时间利用</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--color-mint);">时间充裕 76.93%</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--color-rose);">时间是否"有意义"未评估</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--color-warm-gray);">
+                            <td style="padding: 1rem;">专业学习</td>
+                            <td style="padding: 1rem; text-align: center;">—</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--color-rose);">"拉完了" 26.92%</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--color-warm-gray);">
+                            <td style="padding: 1rem;">心理状态</td>
+                            <td style="padding: 1rem; text-align: center;">—</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--color-rose);">焦虑普遍 76.92%</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem;">未来发展</td>
+                            <td style="padding: 1rem; text-align: center;">—</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--color-rose);">就业焦虑前置</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>💡 核心判断</h3>
+                <p>
+                    当前大学生的幸福感更多停留在<strong>"享乐型满意"</strong>——即基本生活舒适度、低层次情绪体验的满足；而一旦涉及自我认同、意义感、自主性、成长感等<strong>"实现型"</strong>需求，幸福感便急剧下降。这正是大学生幸福指数的<strong>结构性困境</strong>。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Theory Explanation -->
+    <section id="theory" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">05</span>
+                <h2 class="section-title">理论解释</h2>
+                <p class="section-description">为什么"享乐"不能自动走向"实现"？</p>
+            </div>
+
+            <div class="theory-grid">
+                <div class="theory-card animate-on-scroll">
+                    <h3>🧠 基本心理需求的非同步满足</h3>
+                    <p>
+                        <strong>自主性不足：</strong>形式主义活动挤占时间，课程安排与学生节奏不匹配。<br><br>
+                        <strong>胜任感低：</strong>专业满意度"拉完了"最高（26.92%），焦虑频率高（76.92%）。<br><br>
+                        <strong>关联感浅层：</strong>室友关系良好但归属感低，说明关联停留在私人友谊层面。<br><br>
+                        <strong>慈善感缺失：</strong>极少学生提到"帮助他人"带来的幸福感。
+                    </p>
+                </div>
+
+                <div class="theory-card animate-on-scroll">
+                    <h3>🏠 从宿舍到集体的归属感断裂</h3>
+                    <p>
+                        良好的宿舍人际关系能为大学生提供"坚实的心理支撑"，但这种支撑<strong>未能自动转化为学校归属感</strong>。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        王若林等的研究表明：学校归属感在同伴关系与学习投入之间起<strong>部分中介作用</strong>——换言之，仅有良好的同伴关系是不够的，还需要通过归属感这一"桥梁"才能转化为学习投入和幸福感。
+                    </p>
+                </div>
+
+                <div class="theory-card animate-on-scroll">
+                    <h3>💭 情感认知的匮乏</h3>
+                    <p>
+                        努斯鲍姆的情感理论提供了更深刻的诊断：学生缺乏的不是机会，而是<strong>"情感认知"能力</strong>——即对"什么重要"的价值判断能力。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        学生对专业满意度的评价集中为"拉完了"——这不是"不满意"，而是<strong>"无感"</strong>。他们无法说出自己对这个专业究竟是喜欢还是厌恶，为什么喜欢或厌恶。
+                    </p>
+                </div>
+
+                <div class="theory-card animate-on-scroll">
+                    <h3>🎓 大一阶段的特殊性</h3>
+                    <p>
+                        大一新生面临"环境突变"：生活环境、学习方式、人际关系的巨大变化，容易导致适应障碍。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        高中阶段目标清晰（考上大学）、路径明确（刷题考试）、评价单一（分数排名）；而大学突然面临目标多元、路径模糊、评价复杂的局面。<strong>意义坐标系缺失</strong>正是这种转型不适的核心表现。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Strategy -->
+    <section id="strategy" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">06</span>
+                <h2 class="section-title">教育回应策略</h2>
+                <p class="section-description">三大目标与四条路径的系统性教育转型</p>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>🎯 三大核心目标</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                    <div style="background: var(--color-light-white); padding: 1.5rem; border-radius: 8px;">
+                        <h4 style="color: var(--color-coral); margin-bottom: 0.5rem;">提升自主性</h4>
+                        <p style="font-size: 0.9rem;">回应形式主义抱怨、课程压力分散</p>
+                    </div>
+                    <div style="background: var(--color-light-white); padding: 1.5rem; border-radius: 8px;">
+                        <h4 style="color: var(--color-coral); margin-bottom: 0.5rem;">提升胜任感</h4>
+                        <p style="font-size: 0.9rem;">回应专业满意度低、女性尤甚</p>
+                    </div>
+                    <div style="background: var(--color-light-white); padding: 1.5rem; border-radius: 8px;">
+                        <h4 style="color: var(--color-coral); margin-bottom: 0.5rem;">提升归属感与意义感</h4>
+                        <p style="font-size: 0.9rem;">回应归属感分散、焦虑普遍</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="chart-title animate-on-scroll" style="margin: 2rem 0;">🛤️ 四条实施路径</h3>
+
+            <div class="strategy-grid">
+                <div class="strategy-item animate-on-scroll">
+                    <div class="strategy-number">1</div>
+                    <h3>课程与评价改革</h3>
+                    <ul>
+                        <li>扩大选修课比例</li>
+                        <li>建立学生活动审议机制</li>
+                        <li>过程性评价+成长探索记录</li>
+                        <li>设立"非学术成就奖"</li>
+                        <li>淡化排名文化，拒绝优绩主义</li>
+                        <li>专业意义感工作坊</li>
+                    </ul>
+                </div>
+
+                <div class="strategy-item animate-on-scroll">
+                    <div class="strategy-number">2</div>
+                    <h3>人际关系与心理支持</h3>
+                    <ul>
+                        <li>"1+N"朋辈结对</li>
+                        <li>班级"破冰后持续计划"</li>
+                        <li>心理支持可及化（多层次网络）</li>
+                        <li>每学期归属感匿名测评</li>
+                        <li>家校协同机制</li>
+                    </ul>
+                </div>
+
+                <div class="strategy-item animate-on-scroll">
+                    <div class="strategy-number">3</div>
+                    <h3>情感与叙事教育</h3>
+                    <ul>
+                        <li>情感识别与命名训练</li>
+                        <li>价值澄清讨论</li>
+                        <li>消极情感转化</li>
+                        <li>优绩主义批判反思</li>
+                        <li>文学阅读实践</li>
+                        <li>"情感日记"写作</li>
+                    </ul>
+                </div>
+
+                <div class="strategy-item animate-on-scroll">
+                    <div class="strategy-number">4</div>
+                    <h3>慈善感培育</h3>
+                    <ul>
+                        <li>志愿服务纳入实践学时</li>
+                        <li>"互助积分"机制</li>
+                        <li>"我为他人做一件事"体验作业</li>
+                        <li>超越自恋的情感培育</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section id="conclusion" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">07</span>
+                <h2 class="section-title">结论与呼吁</h2>
+                <p class="section-description">重新定义大学生的"好生活"</p>
+            </div>
+
+            <div class="content-card animate-on-scroll">
+                <h3>🔍 四种错误幸福观的批判</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                    <div style="background: var(--color-light-white); padding: 1.5rem; border-radius: 8px;">
+                        <h4 style="color: var(--color-rose); margin-bottom: 0.5rem;">🛒 消费主义幸福</h4>
+                        <p style="font-size: 0.85rem;">将幸福等同于物质占有，永恒的短暂满足</p>
+                    </div>
+                    <div style="background: var(--color-light-white); padding: 1.5rem; border-radius: 8px;">
+                        <h4 style="color: var(--color-rose); margin-bottom: 0.5rem;">🏃 竞争主义幸福</h4>
+                        <p style="font-size: 0.85rem;">将幸福定义为"比别人强"，永恒的焦虑</p>
+                    </div>
+                    <div style="background: var(--color-light-white); padding: 1.5rem; border-radius: 8px;">
+                        <h4 style="color: var(--color-rose); margin-bottom: 0.5rem;">😈 享乐主义幸福</h4>
+                        <p style="font-size: 0.85rem;">追求即时快乐，"快乐跑步机"效应</p>
+                    </div>
+                    <div style="background: var(--color-light-white); padding: 1.5rem; border-radius: 8px;">
+                        <h4 style="color: var(--color-rose); margin-bottom: 0.5rem;">📊 优绩主义幸福</h4>
+                        <p style="font-size: 0.85rem;">"努力=成功=幸福"，链条频频断裂</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="conclusion-grid animate-on-scroll">
+                <div class="conclusion-card">
+                    <h3>✨ 自主选择</h3>
+                    <p>
+                        幸福来自于发自内心的选择，而非外部压力。当一个人做某件事是因为"我想做"而不是"我必须做"时，即使过程辛苦，也会感到充实。这回应了优绩主义的"自我剥削"。
+                    </p>
+                </div>
+                <div class="conclusion-card">
+                    <h3>📈 能力成长</h3>
+                    <p>
+                        幸福来自于在实践中发展自己的能力。每一次"我做到了"的体验，都是幸福感的来源。这回应了优绩主义的"失败恐惧"——失败不是对自我的否定，而是成长的必经之路。
+                    </p>
+                </div>
+                <div class="conclusion-card">
+                    <h3>🤝 意义连接</h3>
+                    <p>
+                        幸福来自于与他人、与社会的有意义连接。孤独的"成功"不是真正的幸福。这回应了优绩主义的"比较焦虑"——你不必问"别人怎么样"，只需问"我与世界的关系是否更深了"。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="quote-text animate-on-scroll">
+            "享乐"是容易的，但也是短暂的。<br>
+            "实现"是艰难的，但也是持久的。<br><br>
+            大学教育的根本使命，不是让学生"活得舒服"，<br>
+            而是帮助他们从"活着"走向"活出意义"。
+        </div>
+    </section>
+
+    <!-- Interactive Features Section -->
+    <section id="interactive" class="section interactive-section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">🎯</span>
+                <h2 class="section-title">互动体验</h2>
+                <p class="section-description">参与测评，获得专属幸福优化建议</p>
+            </div>
+
+            <div class="interactive-cards-grid animate-on-scroll">
+                <div class="interactive-card" id="interactive-card-quiz">
+                    <div class="interactive-card-icon">🌟</div>
+                    <h3>测测你的幸福指数</h3>
+                    <p>完成10道题目，了解你在各个生活维度的幸福感得分</p>
+                    <button id="quiz-start-btn" class="interactive-btn">开始测评</button>
+                </div>
+
+                <div class="interactive-card" id="interactive-card-suggestions">
+                    <div class="interactive-card-icon">💡</div>
+                    <h3>幸福优化建议</h3>
+                    <p>获取个性化幸福提升方案，让生活更加美好</p>
+                    <button id="suggestions-start-btn" class="interactive-btn">获取建议</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- References -->
+    <section id="references" class="section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-number">📚</span>
+                <h2 class="section-title">参考文献</h2>
+                <p class="section-description">学术支撑与理论依据</p>
+            </div>
+
+            <ul class="references-list animate-on-scroll">
+                <li>郭大贤. 基于"自我决定理论"提升大学生幸福感</li>
+                <li>刘英姬. 大学生宿舍人际关系对心理健康的影响研究. 农业科技报, 2026-04-22(007)</li>
+                <li>缪颖婷, 刘莉, 周小丽. 基于马斯洛需求层次理论的高职院校心理育人路径探究. 社会与心理健康教育, 2023(28):173-176</li>
+                <li>王若林, 郭智慧, 曾泽香. 大学生同伴关系与学习投入的关系：学校归属感的中介作用. 心理月刊, 2024(07)</li>
+                <li>王彬. 大学生心理问题产生原因及应对策略探究</li>
+                <li>韩丹. 大学生专业满意度因素分析——基于贵阳市七所高校的调查. 文化产业</li>
+                <li>Marwa Saab（马可）. 基本心理需求、积极情感和幸福感对生活意义的影响：基于自我决定理论的中国与加纳跨文化研究. 东北师范大学, 2023</li>
+                <li>郭可欣. 玛莎·努斯鲍姆的文学伦理学批评研究——以其情感理论为中心. 郑州大学, 2024</li>
+                <li>本小组. 大学生生活幸福指数调研问卷数据. 2026</li>
+                <li>Ryan, R. M., & Deci, E. L. (2001). On happiness and human potentials: A review of research on hedonic and eudaimonic well-being. Annual Review of Psychology, 52, 141-166</li>
+                <li>Martela, F., & Ryan, R. M. (2016). The benefits of benevolence: Basic psychological needs, beneficence, and the enhancement of well-being. Journal of Personality, 84(6), 750-764</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Dimension Detail Modal -->
+    <div id="dimensionModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">
+                    <span id="modalTitleIcon" class="modal-title-icon">🏠</span>
+                    <span id="modalTitle">室友相处关系</span>
+                </h3>
+                <button class="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <!-- Stats Grid -->
+                <div id="modalStatsGrid" class="modal-stats-grid">
+                    <div class="modal-stat-item">
+                        <div class="modal-stat-number">80.77%</div>
+                        <div class="modal-stat-label">积极评价</div>
+                    </div>
+                    <div class="modal-stat-item">
+                        <div class="modal-stat-number">3.85%</div>
+                        <div class="modal-stat-label">负面评价</div>
+                    </div>
+                    <div class="modal-stat-item">
+                        <div class="modal-stat-number">26</div>
+                        <div class="modal-stat-label">有效样本</div>
+                    </div>
+                </div>
+
+                <!-- Chart Section -->
+                <div class="modal-chart-section">
+                    <div class="modal-chart-container">
+                        <canvas id="modalChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Insight Section -->
+                <div class="modal-insight">
+                    <h4><span>💡</span> 数据洞察</h4>
+                    <p id="modalInsightText">室友关系整体表现优异，超过80%的学生评价积极。</p>
+                </div>
+
+                <!-- Navigation Hint -->
+                <div class="modal-nav-hint">
+                    💡 点击卡片区域外或按 ESC 键关闭弹窗
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div id="quiz-modal" class="modal-overlay">
+        <div class="modal-content quiz-modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">🌟 测测你的幸福指数</h3>
+                <button id="quiz-close" class="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="quiz-progress" class="quiz-progress"></div>
+                <div id="quiz-questions" class="quiz-questions"></div>
+                <div id="quiz-result" class="quiz-result"></div>
+                <div id="quiz-nav-btns" class="quiz-nav-btns">
+                    <button id="quiz-prev" class="quiz-nav-btn">← 上一题</button>
+                    <button id="quiz-next" class="quiz-nav-btn primary">下一题 →</button>
+                    <button id="quiz-submit" class="quiz-nav-btn primary">查看结果</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Animation Modal -->
+    <div id="animation-modal" class="modal-overlay">
+        <div class="modal-content animation-modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">🎬 3分钟看懂报告</h3>
+                <button id="animation-close" class="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="animation-progress" class="animation-progress"></div>
+                <div id="animation-content" class="animation-content"></div>
+                <div class="animation-controls">
+                    <button id="animation-prev" class="animation-control-btn">←</button>
+                    <button id="animation-play-pause" class="animation-control-btn play-pause">▶️</button>
+                    <button id="animation-next" class="animation-control-btn">→</button>
+                    <button id="animation-restart" class="animation-control-btn">🔄</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Suggestions Modal -->
+    <div id="suggestions-modal" class="modal-overlay">
+        <div class="modal-content suggestions-modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">🎯 幸福优化建议</h3>
+                <button id="suggestions-close" class="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="suggestions-content" class="suggestions-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>📊 大学生生活幸福指数调研报告</p>
+            <p>《思想道德与法治》课程小组调研成果 | 2026年</p>
+            <div class="footer-badge">
+                享乐有余，实现不足
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
